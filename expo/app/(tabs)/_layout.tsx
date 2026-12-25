@@ -1,16 +1,23 @@
-import { NativeTabs } from "expo-router/native-tabs";
+import { Tabs } from "expo-router/js-tabs";
 
-import { tabs, tabAccent, tabAccentTint } from "@/lib/tabs";
+import { FloatingTabBar } from "@/components/floating-tab-bar";
+import { tabAccent, tabs } from "@/lib/tabs";
 
 export default function TabLayout() {
   return (
-    <NativeTabs tintColor={tabAccent} indicatorColor={tabAccentTint} labelVisibilityMode="labeled">
+    <Tabs
+      screenOptions={{ headerShown: false, tabBarActiveTintColor: tabAccent }}
+      tabBar={(props) => <FloatingTabBar {...props} />}
+    >
       {tabs.map((tab) => (
-        <NativeTabs.Trigger key={tab.name} name={tab.name}>
-          <NativeTabs.Trigger.Icon sf={{ default: tab.sf, selected: tab.selectedSf }} md={tab.md} />
-          <NativeTabs.Trigger.Label>{tab.title}</NativeTabs.Trigger.Label>
-        </NativeTabs.Trigger>
+        <Tabs.Screen
+          key={tab.name}
+          name={tab.name}
+          options={{
+            title: tab.title,
+          }}
+        />
       ))}
-    </NativeTabs>
+    </Tabs>
   );
 }

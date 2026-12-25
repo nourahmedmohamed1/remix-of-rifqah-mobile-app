@@ -1,17 +1,17 @@
 {
   "expo": {
-    "name": "Remix of Rifqah Mobile App",
+    "name": "رفقة",
     "slug": "p4678af2ddf4c4df3adf407b13fe5dd56",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/rifqah-app-icon.png",
     "userInterfaceStyle": "automatic",
-    "scheme": "p4678af2ddf4c4df3adf407b13fe5dd56",
+    "scheme": "rifqah",
     "platforms": ["ios", "android", "web"],
     "ios": {
       "supportsTablet": false,
       "requireFullScreen": true,
-      "bundleIdentifier": "app.rifqahmobileapp.tjp8tt"
+      "bundleIdentifier": "com.rifqah.app"
     },
     "web": {
       "bundler": "metro",
@@ -24,10 +24,11 @@
       "expo-status-bar",
       "expo-web-browser",
       "expo-image",
-      "expo-font"
+      "expo-font",
+      "expo-notifications"
     ],
     "android": {
-      "package": "app.rifqahmobileapp.tjp8tt",
+      "package": "com.rifqah.app",
       "adaptiveIcon": {
         "foregroundImage": "./assets/rifqah-adaptive-foreground.png",
         "backgroundColor": "#F9F7F0"

@@ -1,0 +1,18 @@
+{
+  "stories": [
+    { "id": "ks-1", "title": "[قصة للأطفال ١]", "durationSeconds": 240, "summary": "[ملخص تجريبي للقصة]" },
+    { "id": "ks-2", "title": "[قصة للأطفال ٢]", "durationSeconds": 300, "summary": "[ملخص تجريبي للقصة]" }
+  ],
+  "quran": [
+    { "id": "kq-1", "title": "[مقطع قرآني للأطفال ١ من مصدر موثوق]", "durationSeconds": 180, "summary": "[وصف تجريبي]" },
+    { "id": "kq-2", "title": "[مقطع قرآني للأطفال ٢ من مصدر موثوق]", "durationSeconds": 210, "summary": "[وصف تجريبي]" }
+  ],
+  "adhkar": [
+    { "id": "ka-1", "title": "[ذكر للأطفال ١ من مصدر موثوق]", "durationSeconds": 120, "summary": "[وصف تجريبي]" },
+    { "id": "ka-2", "title": "[ذكر للأطفال ٢ من مصدر موثوق]", "durationSeconds": 150, "summary": "[وصف تجريبي]" }
+  ],
+  "manners": [
+    { "id": "km-1", "title": "[خلق جميل ١]", "durationSeconds": 180, "summary": "[وصف تجريبي]" },
+    { "id": "km-2", "title": "[خلق جميل ٢]", "durationSeconds": 200, "summary": "[وصف تجريبي]" }
+  ]
+}
