@@ -175,8 +175,7 @@ export function FloatingTabBar({
                     ) : null}
                   </View>
                   <Text
-                    numberOfLines={1}
-                    style={{ fontSize: 11, fontWeight: "600", color: tint }}
+                    style={{ fontFamily: "Tajawal_500Medium", fontSize: 13, color: tint }}
                   >
                     {label}
                   </Text>

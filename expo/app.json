@@ -1,17 +1,17 @@
 {
   "expo": {
-    "name": "Untitled",
-    "slug": "p176c95dd1c0c487fade0ce7f67c16e59",
+  "name": "رفقة",
+  "slug": "rifqah",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
+  "icon": "./assets/rifqah-app-icon.png",
     "userInterfaceStyle": "automatic",
-    "scheme": "p176c95dd1c0c487fade0ce7f67c16e59",
+  "scheme": "rifqah",
     "platforms": ["ios", "android", "web"],
     "ios": {
       "supportsTablet": false,
       "requireFullScreen": true,
-      "bundleIdentifier": "app.p176c95dd1c0c487fade0ce7f67c16e59"
+      "bundleIdentifier": "com.rifqah.app"
     },
     "web": {
       "bundler": "metro",
@@ -27,7 +27,11 @@
       "expo-font"
     ],
     "android": {
-      "package": "app.p176c95dd1c0c487fade0ce7f67c16e59"
+      "package": "com.rifqah.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/rifqah-adaptive-foreground.png",
+        "backgroundColor": "#F9F7F0"
+      }
     }
   }
 }
