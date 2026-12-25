@@ -5,6 +5,7 @@ import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { Text } from "@/components/ui/Text";
 import { FeatureTile, PillButton, RifqahLogo, SearchAction } from "@/components/rifqah-ui";
 import { useTabBarClearance } from "@/components/floating-tab-bar";
+import { appConfig } from "@/lib/app-config";
 import { strings } from "@/lib/strings-ar";
 
 function openPlaceholder(title: string) {
@@ -29,7 +30,7 @@ export default function HomeScreen() {
         <View className="mb-group flex-row-reverse items-center justify-between">
           <View className="items-end gap-1">
             <Text className="text-muted-foreground">{strings.home.greeting}</Text>
-            <Text variant="title" weight="bold" className="text-primary">{strings.appName ?? "رفقة"}</Text>
+            <Text variant="title" weight="bold" className="text-primary">{appConfig.appName}</Text>
           </View>
           <RifqahLogo size={72} />
         </View>

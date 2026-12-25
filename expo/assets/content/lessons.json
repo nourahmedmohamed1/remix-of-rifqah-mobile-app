@@ -1,0 +1,222 @@
+[
+  {
+    "id": "lesson-placeholder-1",
+    "sheikhId": "sheikh-placeholder-1",
+    "seriesId": "series-placeholder-1",
+    "title": "[عنوان الدرس ١]",
+    "topic": "تفسير",
+    "durationSeconds": 0,
+    "telegramUrl": null,
+    "audioAsset": null,
+    "createdAt": null
+  },
+  {
+    "id": "lesson-placeholder-2",
+    "sheikhId": "sheikh-placeholder-1",
+    "seriesId": "series-placeholder-1",
+    "title": "[عنوان الدرس ٢]",
+    "topic": "تفسير",
+    "durationSeconds": 0,
+    "telegramUrl": null,
+    "audioAsset": null,
+    "createdAt": null
+  },
+  {
+    "id": "lesson-placeholder-3",
+    "sheikhId": "sheikh-placeholder-1",
+    "seriesId": "series-placeholder-1",
+    "title": "[عنوان الدرس ٣]",
+    "topic": "تفسير",
+    "durationSeconds": 0,
+    "telegramUrl": null,
+    "audioAsset": null,
+    "createdAt": null
+  },
+  {
+    "id": "lesson-placeholder-4",
+    "sheikhId": "sheikh-placeholder-1",
+    "seriesId": "series-placeholder-1",
+    "title": "[عنوان الدرس ٤]",
+    "topic": "تفسير",
+    "durationSeconds": 0,
+    "telegramUrl": null,
+    "audioAsset": null,
+    "createdAt": null
+  },
+  {
+    "id": "lesson-placeholder-5",
+    "sheikhId": "sheikh-placeholder-2",
+    "seriesId": "series-placeholder-2",
+    "title": "[عنوان الدرس ٥]",
+    "topic": "سيرة",
+    "durationSeconds": 0,
+    "telegramUrl": null,
+    "audioAsset": null,
+    "createdAt": null
+  },
+  {
+    "id": "lesson-placeholder-6",
+    "sheikhId": "sheikh-placeholder-2",
+    "seriesId": "series-placeholder-2",
+    "title": "[عنوان الدرس ٦]",
+    "topic": "سيرة",
+    "durationSeconds": 0,
+    "telegramUrl": null,
+    "audioAsset": null,
+    "createdAt": null
+  },
+  {
+    "id": "lesson-placeholder-7",
+    "sheikhId": "sheikh-placeholder-2",
+    "seriesId": "series-placeholder-2",
+    "title": "[عنوان الدرس ٧]",
+    "topic": "سيرة",
+    "durationSeconds": 0,
+    "telegramUrl": null,
+    "audioAsset": null,
+    "createdAt": null
+  },
+  {
+    "id": "lesson-placeholder-8",
+    "sheikhId": "sheikh-placeholder-2",
+    "seriesId": "series-placeholder-2",
+    "title": "[عنوان الدرس ٨]",
+    "topic": "سيرة",
+    "durationSeconds": 0,
+    "telegramUrl": null,
+    "audioAsset": null,
+    "createdAt": null
+  },
+  {
+    "id": "lesson-placeholder-9",
+    "sheikhId": "sheikh-placeholder-3",
+    "seriesId": "series-placeholder-3",
+    "title": "[عنوان الدرس ٩]",
+    "topic": "تفسير",
+    "durationSeconds": 0,
+    "telegramUrl": null,
+    "audioAsset": null,
+    "createdAt": null
+  },
+  {
+    "id": "lesson-placeholder-10",
+    "sheikhId": "sheikh-placeholder-3",
+    "seriesId": "series-placeholder-3",
+    "title": "[عنوان الدرس ١]",
+    "topic": "تفسير",
+    "durationSeconds": 0,
+    "telegramUrl": null,
+    "audioAsset": null,
+    "createdAt": null
+  },
+  {
+    "id": "lesson-placeholder-11",
+    "sheikhId": "sheikh-placeholder-3",
+    "seriesId": "series-placeholder-3",
+    "title": "[عنوان الدرس ٢]",
+    "topic": "تفسير",
+    "durationSeconds": 0,
+    "telegramUrl": null,
+    "audioAsset": null,
+    "createdAt": null
+  },
+  {
+    "id": "lesson-placeholder-12",
+    "sheikhId": "sheikh-placeholder-3",
+    "seriesId": "series-placeholder-3",
+    "title": "[عنوان الدرس ٣]",
+    "topic": "تفسير",
+    "durationSeconds": 0,
+    "telegramUrl": null,
+    "audioAsset": null,
+    "createdAt": null
+  },
+  {
+    "id": "lesson-placeholder-13",
+    "sheikhId": "sheikh-placeholder-1",
+    "seriesId": "series-placeholder-4",
+    "title": "[عنوان الدرس ٤]",
+    "topic": "other",
+    "durationSeconds": 0,
+    "telegramUrl": null,
+    "audioAsset": null,
+    "createdAt": null
+  },
+  {
+    "id": "lesson-placeholder-14",
+    "sheikhId": "sheikh-placeholder-1",
+    "seriesId": "series-placeholder-4",
+    "title": "[عنوان الدرس ٥]",
+    "topic": "other",
+    "durationSeconds": 0,
+    "telegramUrl": null,
+    "audioAsset": null,
+    "createdAt": null
+  },
+  {
+    "id": "lesson-placeholder-15",
+    "sheikhId": "sheikh-placeholder-1",
+    "seriesId": "series-placeholder-4",
+    "title": "[عنوان الدرس ٦]",
+    "topic": "other",
+    "durationSeconds": 0,
+    "telegramUrl": null,
+    "audioAsset": null,
+    "createdAt": null
+  },
+  {
+    "id": "lesson-placeholder-16",
+    "sheikhId": "sheikh-placeholder-1",
+    "seriesId": "series-placeholder-4",
+    "title": "[عنوان الدرس ٧]",
+    "topic": "other",
+    "durationSeconds": 0,
+    "telegramUrl": null,
+    "audioAsset": null,
+    "createdAt": null
+  },
+  {
+    "id": "lesson-placeholder-17",
+    "sheikhId": "sheikh-placeholder-2",
+    "seriesId": "series-placeholder-5",
+    "title": "[عنوان الدرس ٨]",
+    "topic": "سيرة",
+    "durationSeconds": 0,
+    "telegramUrl": null,
+    "audioAsset": null,
+    "createdAt": null
+  },
+  {
+    "id": "lesson-placeholder-18",
+    "sheikhId": "sheikh-placeholder-2",
+    "seriesId": "series-placeholder-5",
+    "title": "[عنوان الدرس ٩]",
+    "topic": "سيرة",
+    "durationSeconds": 0,
+    "telegramUrl": null,
+    "audioAsset": null,
+    "createdAt": null
+  },
+  {
+    "id": "lesson-placeholder-19",
+    "sheikhId": "sheikh-placeholder-2",
+    "seriesId": "series-placeholder-5",
+    "title": "[عنوان الدرس ١]",
+    "topic": "سيرة",
+    "durationSeconds": 0,
+    "telegramUrl": null,
+    "audioAsset": null,
+    "createdAt": null
+  },
+  {
+    "id": "lesson-placeholder-20",
+    "sheikhId": "sheikh-placeholder-2",
+    "seriesId": "series-placeholder-5",
+    "title": "[عنوان الدرس ٢]",
+    "topic": "سيرة",
+    "durationSeconds": 0,
+    "telegramUrl": null,
+    "audioAsset": null,
+    "createdAt": null
+  }
+]

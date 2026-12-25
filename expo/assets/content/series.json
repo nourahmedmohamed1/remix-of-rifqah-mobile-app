@@ -1,0 +1,32 @@
+[
+  {
+    "id": "series-placeholder-1",
+    "sheikhId": "sheikh-placeholder-1",
+    "title": "[سلسلة الدروس ١]",
+    "topic": "تفسير"
+  },
+  {
+    "id": "series-placeholder-2",
+    "sheikhId": "sheikh-placeholder-2",
+    "title": "[سلسلة الدروس ٢]",
+    "topic": "سيرة"
+  },
+  {
+    "id": "series-placeholder-3",
+    "sheikhId": "sheikh-placeholder-3",
+    "title": "[سلسلة الدروس ٣]",
+    "topic": "تفسير"
+  },
+  {
+    "id": "series-placeholder-4",
+    "sheikhId": "sheikh-placeholder-1",
+    "title": "[سلسلة الدروس ٤]",
+    "topic": "other"
+  },
+  {
+    "id": "series-placeholder-5",
+    "sheikhId": "sheikh-placeholder-2",
+    "title": "[سلسلة الدروس ٥]",
+    "topic": "سيرة"
+  }
+]
