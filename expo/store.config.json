@@ -1,0 +1,35 @@
+{
+  "configVersion": 0,
+  "apple": {
+    "info": {
+      "en-US": {
+        "title": "Rifqah: Sheikhs & Reminders",
+        "subtitle": "Islamic lectures and daily ale",
+        "description": "Rifqah brings a calm, focused space for your daily faith routine.\n\nBrowse a list of sheikhs, find who you are looking for with search, and keep your favorite voices close.\n\nSet reminders and receive notifications so important moments in your day are not missed. Your preferences stay saved on your device.\n\nManage your profile from the account tab, and move between Home, Sheikhs, Reminders and Account with simple tab navigation.\n\nThe interface uses the Tajawal typeface, with smooth animations and gentle haptic feedback, for a clean and comfortable reading experience.\n\nDownload Rifqah and build a steady routine, one reminder at a time.",
+        "keywords": [
+          "muslim",
+          "islam",
+          "scholar",
+          "dua",
+          "prayer",
+          "alarm",
+          "quran",
+          "notify",
+          "faith",
+          "search",
+          "companion"
+        ],
+        "promoText": ""
+      }
+    }
+  },
+  "play": {
+    "info": {
+      "en-US": {
+        "title": "Rifqah: Sheikhs & Reminders",
+        "shortDescription": "Browse sheikhs, search easily, and set reminders with notifications.",
+        "fullDescription": "Rifqah is a companion for your daily faith routine. It combines a sheikhs directory, search, and reminders in one clean mobile app.\n\nBrowse sheikhs\nOpen the Sheikhs tab to explore a list of scholars and speakers. When you want someone specific, the search screen helps you find them quickly.\n\nStay on track with reminders\nCreate reminders and get notifications on your phone, so key moments in your day are not forgotten. Your settings are stored locally on your device, so they are there when you return.\n\nSimple navigation\nMove between Home, Sheikhs, Reminders and Account using the tab bar. The account tab is where you manage your profile.\n\nComfortable design\nThe interface uses the Tajawal font for clear Arabic and Latin text, along with smooth animations and subtle haptic feedback that make every tap feel responsive.\n\nWho it is for\nAnyone who wants an organized way to follow scholars, search their names, and keep consistent with daily reminders.\n\nInstall it today and make your routine easier to keep."
+      }
+    }
+  }
+}
